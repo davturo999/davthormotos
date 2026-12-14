@@ -1,6 +1,6 @@
 /**
  * ============================================================
- *  ARCHIVO DE PRODUCTOS - motorepuestosya.com
+ *  ARCHIVO DE PRODUCTOS - davthormotos.com
  * ============================================================
  *
  *  👋 ¡Hola David! Este es el archivo donde manejas TODOS los
@@ -797,6 +797,22 @@ const PRODUCTOS = [
   ]
 },
 
+  {
+  id: "prod_046",
+  sku: "DVT-GIX-OT-0001",
+  referencia: "",
+  nombre: "Pedal Cambios Suzuki 250 con columpio",
+  descripcion: "Pedal de cambios para Suziki 250, viene con columpio trasero incluido.",
+  precio: 89000,
+  categoria: "Otros",
+  marca: "Philips",
+  compatibilidad: "Apache RTR 160, Apache RTR 180, Apache RTR 200",
+  stock: true,
+  destacado: true,
+  imagenes: [
+    "data/images/gixxer250_pedal_cambios_columpio.jpg"
+  ]
+},
 ];
 
 // ============================================================
@@ -819,7 +835,7 @@ const PROMOCIONES = [
   {
     id: "promo_001",
     titulo: "¡Semana de las Bujías!",
-    descripcion: "Del 21 al 25 de abril, todas las bujías NGK con descuento especial. No dejes que tu moto falle cuando más la necesitas.",
+    descripcion: "Del 21 al 25 de diciembre, todas las bujías NGK con descuento especial. No dejes que tu moto falle cuando más la necesitas.",
     fechas: "21 al 25 de Abril",
     emoji: "⚡",
     activa: true
@@ -828,8 +844,8 @@ const PROMOCIONES = [
   {
     id: "promo_002",
     titulo: "Mes del Aceite",
-    descripcion: "Durante mayo, aceite 10W-40 con descuento en compras de 2 litros o más. Cuida el corazón de tu moto.",
-    fechas: "Todo el mes de Mayo",
+    descripcion: "Durante diciembre, aceite 10W-40 con descuento en todas las unidades.",
+    fechas: "Todo el mes de diciembre",
     emoji: "🛢️",
     activa: true
   },
