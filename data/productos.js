@@ -1,3 +1,9 @@
+
+
+
+
+
+
 /**
  * ============================================================
  *  ARCHIVO DE PRODUCTOS - davthormotos.com
@@ -813,6 +819,40 @@ const PRODUCTOS = [
     "data/images/gixxer250_pedal_cambios_columpio.jpg"
   ]
 },
+
+  {
+  id: "prod_047",
+  sku: "DVT-GIX-CON-0047",
+  referencia: "",
+  nombre: "Manigueta de clutch Suzuki Gixxer 250",
+  descripcion: "Manigueta de clutch marca KTO para Suzuki Gixxer 250. Repuesto de reemplazo para el sistema de embrague.",
+  precio: 35000,
+  categoria: "Control",
+  marca: "KTO",
+  compatibilidad: "Suzuki Gixxer 250",
+  stock: true,
+  destacado: false,
+  imagenes: [
+    "data/images/manigueta-clutch-gixxer-250.jpg"
+  ]
+},
+
+  {
+  id: "prod_048",
+  sku: "DVT-DUK-CON-0048",
+  referencia: "",
+  nombre: "Juego de espejos KTM Duke 390 3G",
+  descripcion: "Juego de espejos marca KTO compatible con KTM Duke 390 de tercera generación (3G).",
+  precio: 160000,
+  categoria: "Control",
+  marca: "KTO",
+  compatibilidad: "KTM Duke 390 3G",
+  stock: true,
+  destacado: false,
+  imagenes: [
+    "data/images/espejos-duke-390-3g.jpg"
+  ]
+},
 ];
 
 // ============================================================
@@ -873,3 +913,6 @@ const CONTACTO = {
   horario: "24/7 envios Bogota",
   email: "ventas@davthormotos.com"  // Actualiza cuando tengas el correo
 };
+
+
+
