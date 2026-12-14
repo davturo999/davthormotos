@@ -178,5 +178,3 @@ Para mejorar aún más:
 | Ver cambios local | Abre `index.html` en tu navegador |
 
 ---
-
-Hecho con 💛 para David y MotoRepuestosYa 🇨🇴
