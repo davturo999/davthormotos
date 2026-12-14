@@ -803,10 +803,10 @@ const PRODUCTOS = [
   referencia: "",
   nombre: "Pedal Cambios Suzuki 250 con columpio",
   descripcion: "Pedal de cambios para Suziki 250, viene con columpio trasero incluido.",
-  precio: 89000,
+  precio: 80000,
   categoria: "Otros",
-  marca: "Philips",
-  compatibilidad: "Apache RTR 160, Apache RTR 180, Apache RTR 200",
+  marca: "KTO",
+  compatibilidad: "Gixxer250",
   stock: true,
   destacado: true,
   imagenes: [
