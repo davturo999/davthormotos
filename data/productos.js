@@ -847,8 +847,6 @@ const PRODUCTOS = [
     "data/images/espejos-duke-390-3g.jpg"
   ]
 },
-];
-
 
 {
   id: "prod_049",
@@ -1189,6 +1187,8 @@ const PRODUCTOS = [
     "data/images/caucho-campana-suzuki-gn-125.jpg"
   ]
 },
+
+];
 
 // ============================================================
 //  PROMOCIONES VIGENTES
