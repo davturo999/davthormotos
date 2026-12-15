@@ -849,6 +849,347 @@ const PRODUCTOS = [
 },
 ];
 
+
+{
+  id: "prod_049",
+  sku: "DVT-RAI-FIL-0049",
+  referencia: "N6040620",
+  nombre: "Filtro de aire TVS Raider 125",
+  descripcion: "Elemento filtrante para TVS Raider 125. Ayuda a retener partículas e impurezas y protege el motor durante su funcionamiento.",
+  precio: 42000,
+  categoria: "Filtros",
+  marca: "TVS Original",
+  compatibilidad: "TVS Raider 125",
+  stock: true,
+  destacado: false,
+  imagenes: [
+    "data/images/filtro-aire-tvs-raider-125.jpg"
+  ]
+},
+
+{
+  id: "prod_050",
+  sku: "DVT-RAI-TRA-0050",
+  referencia: "N6321440",
+  nombre: "Kit de arrastre TVS Raider 125",
+  descripcion: "Kit de arrastre para TVS Raider 125. Incluye cadena, piñón y sprocket para recuperar una transmisión eficiente y confiable.",
+  precio: 95000,
+  categoria: "Transmisión",
+  marca: "Genérico",
+  compatibilidad: "TVS Raider 125",
+  stock: true,
+  destacado: true,
+  imagenes: [
+    "data/images/kit-arrastre-tvs-raider-125.jpg"
+  ]
+},
+
+{
+  id: "prod_051",
+  sku: "DVT-RAI-FRE-0051",
+  referencia: "",
+  nombre: "Pastillas de freno delanteras TVS Raider 125",
+  descripcion: "Juego de pastillas delanteras para el sistema de freno de disco. Diseñadas para ofrecer frenado progresivo y buen desempeño.",
+  precio: 48000,
+  categoria: "Frenos",
+  marca: "Genérico",
+  compatibilidad: "TVS Raider 125",
+  stock: true,
+  destacado: false,
+  imagenes: [
+    "data/images/pastillas-delanteras-tvs-raider-125.jpg"
+  ]
+},
+
+{
+  id: "prod_052",
+  sku: "DVT-RAI-FRE-0052",
+  referencia: "",
+  nombre: "Disco de freno delantero TVS Raider 125",
+  descripcion: "Disco de freno delantero de reemplazo para TVS Raider 125. Componente del sistema de frenado para mantener una respuesta segura.",
+  precio: 95000,
+  categoria: "Frenos",
+  marca: "Genérico",
+  compatibilidad: "TVS Raider 125",
+  stock: true,
+  destacado: false,
+  imagenes: [
+    "data/images/disco-freno-delantero-tvs-raider-125.jpg"
+  ]
+},
+
+{
+  id: "prod_053",
+  sku: "DVT-RAI-MOT-0053",
+  referencia: "",
+  nombre: "Bujía TVS Raider 125",
+  descripcion: "Bujía de encendido para TVS Raider 125. Permite una combustión adecuada y contribuye al arranque y funcionamiento del motor.",
+  precio: 18000,
+  categoria: "Motor",
+  marca: "Genérico",
+  compatibilidad: "TVS Raider 125",
+  stock: true,
+  destacado: false,
+  imagenes: [
+    "data/images/bujia-tvs-raider-125.jpg"
+  ]
+},
+
+{
+  id: "prod_054",
+  sku: "DVT-RAI-CON-0054",
+  referencia: "",
+  nombre: "Guaya de clutch TVS Raider 125",
+  descripcion: "Cable de accionamiento del embrague para TVS Raider 125. Permite un accionamiento adecuado y suave del sistema de clutch.",
+  precio: 28000,
+  categoria: "Control",
+  marca: "Genérico",
+  compatibilidad: "TVS Raider 125",
+  stock: true,
+  destacado: false,
+  imagenes: [
+    "data/images/guaya-clutch-tvs-raider-125.jpg"
+  ]
+},
+
+{
+  id: "prod_055",
+  sku: "DVT-RAI-CON-0055",
+  referencia: "",
+  nombre: "Guaya de acelerador TVS Raider 125",
+  descripcion: "Cable de acelerador de reemplazo para TVS Raider 125. Diseñado para transmitir el movimiento del mando al sistema de aceleración.",
+  precio: 32000,
+  categoria: "Control",
+  marca: "Genérico",
+  compatibilidad: "TVS Raider 125",
+  stock: true,
+  destacado: false,
+  imagenes: [
+    "data/images/guaya-acelerador-tvs-raider-125.jpg"
+  ]
+},
+
+{
+  id: "prod_056",
+  sku: "DVT-RAI-FRE-0056",
+  referencia: "",
+  nombre: "Bandas de freno traseras TVS Raider 125",
+  descripcion: "Juego de bandas para el freno trasero de TVS Raider 125. Repuesto de desgaste para recuperar una frenada adecuada.",
+  precio: 35000,
+  categoria: "Frenos",
+  marca: "Genérico",
+  compatibilidad: "TVS Raider 125",
+  stock: true,
+  destacado: false,
+  imagenes: [
+    "data/images/bandas-freno-traseras-tvs-raider-125.jpg"
+  ]
+},
+
+{
+  id: "prod_057",
+  sku: "DVT-RAI-MOT-0057",
+  referencia: "",
+  nombre: "Filtro de gasolina TVS Raider 125",
+  descripcion: "Filtro para el sistema de alimentación de combustible. Ayuda a retener impurezas antes de que lleguen al motor.",
+  precio: 12000,
+  categoria: "Filtros",
+  marca: "Genérico",
+  compatibilidad: "TVS Raider 125",
+  stock: true,
+  destacado: false,
+  imagenes: [
+    "data/images/filtro-gasolina-tvs-raider-125.jpg"
+  ]
+},
+
+{
+  id: "prod_058",
+  sku: "DVT-RAI-MOT-0058",
+  referencia: "",
+  nombre: "Kit de discos de clutch TVS Raider 125",
+  descripcion: "Juego de discos para mantenimiento del sistema de embrague de TVS Raider 125. Permite recuperar el acople y funcionamiento del clutch.",
+  precio: 65000,
+  categoria: "Motor",
+  marca: "Genérico",
+  compatibilidad: "TVS Raider 125",
+  stock: true,
+  destacado: false,
+  imagenes: [
+    "data/images/kit-discos-clutch-tvs-raider-125.jpg"
+  ]
+},
+
+{
+  id: "prod_059",
+  sku: "DVT-GN-FIL-0059",
+  referencia: "13780S45F00-000",
+  nombre: "Filtro de aire Suzuki GN 125",
+  descripcion: "Elemento filtrante para Suzuki GN 125. Ayuda a mantener el aire de admisión libre de partículas y protege el motor.",
+  precio: 28000,
+  categoria: "Filtros",
+  marca: "Suzuki Original",
+  compatibilidad: "Suzuki GN 125, Suzuki GS 125",
+  stock: true,
+  destacado: true,
+  imagenes: [
+    "data/images/filtro-aire-suzuki-gn-125.jpg"
+  ]
+},
+
+{
+  id: "prod_060",
+  sku: "DVT-GN-TRA-0060",
+  referencia: "",
+  nombre: "Kit de arrastre Suzuki GN 125",
+  descripcion: "Kit de transmisión para Suzuki GN 125. Incluye componentes de arrastre para una transmisión eficiente de potencia.",
+  precio: 58500,
+  categoria: "Transmisión",
+  marca: "Genérico",
+  compatibilidad: "Suzuki GN 125",
+  stock: true,
+  destacado: true,
+  imagenes: [
+    "data/images/kit-arrastre-suzuki-gn-125.jpg"
+  ]
+},
+
+{
+  id: "prod_061",
+  sku: "DVT-GN-FRE-0061",
+  referencia: "54410S45F00-000",
+  nombre: "Kit de bandas de freno Suzuki GN 125",
+  descripcion: "Juego de bandas y resortes para el sistema de freno trasero. Repuesto de desgaste para mantenimiento del sistema de frenado.",
+  precio: 28000,
+  categoria: "Frenos",
+  marca: "Suzuki Original",
+  compatibilidad: "Suzuki GN 125, GS 125, DR 200, Step",
+  stock: true,
+  destacado: false,
+  imagenes: [
+    "data/images/kit-bandas-freno-suzuki-gn-125.jpg"
+  ]
+},
+
+{
+  id: "prod_062",
+  sku: "DVT-GN-FRE-0062",
+  referencia: "59211S13001-000",
+  nombre: "Disco de freno Suzuki GN 125",
+  descripcion: "Disco delantero de freno para Suzuki GN 125. Componente de reemplazo para conservar el funcionamiento adecuado del sistema de frenado.",
+  precio: 75000,
+  categoria: "Frenos",
+  marca: "Suzuki Original",
+  compatibilidad: "Suzuki GN 125",
+  stock: true,
+  destacado: false,
+  imagenes: [
+    "data/images/disco-freno-suzuki-gn-125.jpg"
+  ]
+},
+
+{
+  id: "prod_063",
+  sku: "DVT-GN-MOT-0063",
+  referencia: "21441S13A20-000",
+  nombre: "Kit de discos de clutch Suzuki GN 125",
+  descripcion: "Juego de discos de embrague para mantenimiento del sistema de clutch. Ayuda a recuperar el acople y funcionamiento de la transmisión.",
+  precio: 55000,
+  categoria: "Motor",
+  marca: "Suzuki Original",
+  compatibilidad: "Suzuki GN 125, Suzuki GS 125",
+  stock: true,
+  destacado: false,
+  imagenes: [
+    "data/images/kit-discos-clutch-suzuki-gn-125.jpg"
+  ]
+},
+
+{
+  id: "prod_064",
+  sku: "DVT-GN-FIL-0064",
+  referencia: "44360S05700-000",
+  nombre: "Filtro de gasolina Suzuki GN 125",
+  descripcion: "Filtro de combustible para retener impurezas y ayudar a proteger el sistema de alimentación de la motocicleta.",
+  precio: 10000,
+  categoria: "Filtros",
+  marca: "Suzuki Original",
+  compatibilidad: "Suzuki GN 125, Suzuki AX 100",
+  stock: true,
+  destacado: false,
+  imagenes: [
+    "data/images/filtro-gasolina-suzuki-gn-125.jpg"
+  ]
+},
+
+{
+  id: "prod_065",
+  sku: "DVT-GN-CON-0065",
+  referencia: "56500S/56600S44200",
+  nombre: "Juego de espejos Suzuki GN 125",
+  descripcion: "Juego de espejos retrovisores derecho e izquierdo para Suzuki GN 125. Repuesto para recuperar visibilidad y funcionalidad.",
+  precio: 30000,
+  categoria: "Control",
+  marca: "Genérico",
+  compatibilidad: "Suzuki GN 125",
+  stock: true,
+  destacado: false,
+  imagenes: [
+    "data/images/juego-espejos-suzuki-gn-125.jpg"
+  ]
+},
+
+{
+  id: "prod_066",
+  sku: "DVT-GN-ELE-0066",
+  referencia: "37200S45F10-000",
+  nombre: "Comando derecho Suzuki GN 125",
+  descripcion: "Mando eléctrico derecho para controlar las funciones correspondientes del manubrio de Suzuki GN 125.",
+  precio: 45000,
+  categoria: "Eléctrico",
+  marca: "Suzuki Original",
+  compatibilidad: "Suzuki GN 125",
+  stock: true,
+  destacado: false,
+  imagenes: [
+    "data/images/comando-derecho-suzuki-gn-125.jpg"
+  ]
+},
+
+{
+  id: "prod_067",
+  sku: "DVT-GN-ELE-0067",
+  referencia: "57500S45F10-000",
+  nombre: "Comando izquierdo Suzuki GN 125",
+  descripcion: "Mando eléctrico izquierdo para controlar luces, direccionales y funciones correspondientes del manubrio.",
+  precio: 45000,
+  categoria: "Eléctrico",
+  marca: "Suzuki Original",
+  compatibilidad: "Suzuki GN 125",
+  stock: true,
+  destacado: false,
+  imagenes: [
+    "data/images/comando-izquierdo-suzuki-gn-125.jpg"
+  ]
+},
+
+{
+  id: "prod_068",
+  sku: "DVT-GN-TRA-0068",
+  referencia: "64651S38300-000",
+  nombre: "Caucho de campana Suzuki GN 125",
+  descripcion: "Amortiguador de caucho para la campana de la rueda trasera. Ayuda a reducir golpes y vibraciones en el sistema de transmisión.",
+  precio: 12000,
+  categoria: "Transmisión",
+  marca: "Suzuki Original",
+  compatibilidad: "Suzuki GN 125, Suzuki GS 125",
+  stock: true,
+  destacado: false,
+  imagenes: [
+    "data/images/caucho-campana-suzuki-gn-125.jpg"
+  ]
+},
+
 // ============================================================
 //  PROMOCIONES VIGENTES
 // ============================================================
